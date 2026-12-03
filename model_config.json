@@ -1,0 +1,101 @@
+{
+    "model_name": "[SC211]FINAL",
+    "architecture": "YOLOv8n",
+    "model_file": "models/resistorvision.onnx",
+    "input_name": "images",
+    "output_name": "output0",
+    "input_shape": [
+        1,
+        3,
+        640,
+        640
+    ],
+    "output_shape": [
+        1,
+        17,
+        8400
+    ],
+    "input_size": 640,
+    "num_classes": 13,
+    "class_names": [
+        "resistor",
+        "black",
+        "brown",
+        "red",
+        "orange",
+        "yellow",
+        "green",
+        "blue",
+        "violet",
+        "gray",
+        "white",
+        "gold",
+        "silver"
+    ],
+    "confidence_threshold": 0.545,
+    "nms_iou": 0.7,
+    "gap_ratio": 1.1,
+    "alignment_ratio_limit": 0.35,
+    "resistor_box_margin": 0.05,
+    "supported_calculation_bands": [
+        3,
+        4,
+        5
+    ],
+    "automatic_recognition_bands": [
+        4,
+        5
+    ],
+    "preprocessing": {
+        "method": "letterbox",
+        "padding_value": 114,
+        "color_order": "RGB",
+        "normalization": 255.0,
+        "layout": "NCHW"
+    },
+    "postprocessing": {
+        "class_aware_nms": true,
+        "max_detections": 300
+    },
+    "model_sha256": "2ea39ffc612d46cae33afdfd90e0df063b30faa01334261631d6efb98d20fe10",
+    "experimental_automatic_recognition_bands": [
+        3,
+        4,
+        5
+    ],
+    "scanner_release": "body-v4",
+    "camera_target_fps": 30,
+    "inference_backend": "wasm-worker-1thread",
+    "scanner_source_sha256": {
+        "app.js": "2eb13d93ca1dfb849601082eb21442b0b77b59de294494e73ce699f87383072a",
+        "decoder.js": "20408e2ef1e190cb8e037dc1d0d97caf821ce732b4630e8b195ea6c9f97363ad",
+        "icons/icon-192.png": "d5bb26a4585fd9f6282866671a8c356885dd9cf005cffbafa21325ca5c32003d",
+        "icons/icon-512.png": "dc853b219b7127e31c73cae038f536f30db1cda1049b7a89c1f0f0782ffc0119",
+        "index.html": "3af197271a649388ecf104f1907650c758442757df2d2589e7420cd14f787690",
+        "inference-worker.js": "fd3f62c9fe183e7b97428d60e402c5f18259c677b4f832f2f21359c9018798ca",
+        "manifest.json": "17b65958b9f30f76a7af33fbb82d03ed35e3e256d27648fa801679336e701e5e",
+        "runtime/LICENSE": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+        "runtime/ThirdPartyNotices.txt": "e9e90971a8e75a9a8ac0c6412e29c1202d079998389915aa485f46c816c3b4cc",
+        "runtime/ort-wasm-simd-threaded.mjs": "30dd851d9c00622940500f71ddd2ff8820c5cb65270816080175b958705385a8",
+        "runtime/ort-wasm-simd-threaded.wasm": "71aef04959c5c1b6de461b6538e2058e306610034a85aad2742d0c7fd4533fe4",
+        "runtime/ort.wasm.min.js": "65e09376df69107e881b5c34d2d37aed333a366b6d941073ec518168e269b87d",
+        "style.css": "01b50a5bbe848ac520a88e7e2e275a3c432aa6b07e9192c5c0af7103fd602cc7",
+        "sw.js": "5481a71e95336b593ca93264654d98462b666d62d2f08ebaea41ca6ec6f95730"
+    },
+    "three_band_edge_hint": false,
+    "roi": {
+        "width_fraction": 0.64,
+        "height_fraction": 0.48,
+        "body_min": 0.38,
+        "body_success_min": 0.49,
+        "band_min": 0.29,
+        "raw_band_min": 0.1,
+        "mean_band_min": 0.45,
+        "extra_band_min": 0.23,
+        "three_band_min": 0.52,
+        "profile_body_min": 0.7,
+        "profile_reference_min": 0.47
+    },
+    "scanner_revision": "v4.3",
+    "runtime_version": "1.22.0"
+}
